@@ -1,0 +1,1 @@
+Never call a task done until you've actually run the test or build command and seen it pass; paste the output, and if you couldn't run it, say so rather than claim success.
